@@ -1,0 +1,7 @@
+-N
+Disable optimization
+
+-l
+Disable inlining.
+
+go test -gcflags="-N -l"

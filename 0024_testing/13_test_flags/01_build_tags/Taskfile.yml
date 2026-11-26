@@ -1,0 +1,23 @@
+version: "3"
+
+vars:
+  GOBIN: '{{.ROOT_DIR}}/bin'
+  GOLANGCI_LINT_VERSION: 'v1.64.5'
+
+tasks:
+  model_test:
+    desc: "Run model tests"
+    cmds:
+      - go test -tags=model_test -v -race ./...
+
+  perf_test:
+    desc: "Run perf tests"
+    cmds:
+      - go test -tags=performance_test -v ./...
+
+  test:
+    desc: "Run perf tests"
+    cmds:
+      - go test -tags model_test,performance_test -v ./...
+
+      # go test -tags=model_test,performance_test -v ./...

@@ -1,0 +1,17 @@
+version: "3"
+
+tasks:
+  run_p1:
+    desc: "Simple compilation"
+    cmds:
+      - go test -parallel 10 -p 1 -count 1 ./...
+
+  run_p10:
+    desc: "Manual compilation"
+    cmds:
+      - go test -parallel 10 -p 10 -count 1 ./...
+
+#        -p n
+#        the number of programs, such as build commands or
+#        test binaries, that can be run in parallel.
+#        The default is GOMAXPROCS, normally the number of CPUs available.

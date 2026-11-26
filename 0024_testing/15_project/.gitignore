@@ -1,0 +1,16 @@
+.idea
+*.txt
+/bin
+/generated
+/cover.out
+/cover.out.tmp
+.env
+old_project
+README.md
+/docs/spec
+node_modules
+dist
+pkg/generated
+!Taskfile.yml
+!ci.yaml
+mocks

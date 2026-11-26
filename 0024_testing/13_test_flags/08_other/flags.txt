@@ -1,0 +1,35 @@
+-bench
+-benchtime
+-cpu
+-outputdir:  Place output files from profiling and test artifacts in the specified directory, by default the directory in which "go test" is running.
+
+-cover
+-covermode
+-coverpkg
+
+
+-blockprofile
+-blockprofilerate
+-coverprofile
+-cpuprofile
+-memprofile
+-memprofilerate
+-mutexprofile
+-mutexprofilefraction
+-trace
+
+-failfast: Do not start new tests after the first test failure.
+
+-fullpath: Show full file names in the error messages.
+
+-fuzz
+-fuzztime
+-fuzzminimizetime t
+
+-list
+
+List tests, benchmarks, fuzz tests, or examples matching the regular
+expression. No tests, benchmarks, fuzz tests, or examples will be run.
+This will only list top-level tests. No subtest or subbenchmarks will be
+shown.
+

@@ -1,0 +1,8 @@
+{"Time":"2026-03-12T19:31:36.519135+03:00","Action":"start","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout"}
+{"Time":"2026-03-12T19:31:36.771309+03:00","Action":"run","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Test":"TestPerf"}
+{"Time":"2026-03-12T19:31:36.771616+03:00","Action":"output","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Test":"TestPerf","Output":"=== RUN   TestPerf\n"}
+{"Time":"2026-03-12T19:31:46.772297+03:00","Action":"output","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Test":"TestPerf","Output":"--- PASS: TestPerf (10.00s)\n"}
+{"Time":"2026-03-12T19:31:46.772359+03:00","Action":"pass","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Test":"TestPerf","Elapsed":10}
+{"Time":"2026-03-12T19:31:46.77311+03:00","Action":"output","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Output":"PASS\n"}
+{"Time":"2026-03-12T19:31:46.773175+03:00","Action":"output","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Output":"ok  \tgithub.com/igoroutine-courses/open.testing/13_test_flags/05_timeout\t10.253s\n"}
+{"Time":"2026-03-12T19:31:46.777416+03:00","Action":"pass","Package":"github.com/igoroutine-courses/open.testing/13_test_flags/05_timeout","Elapsed":10.258}

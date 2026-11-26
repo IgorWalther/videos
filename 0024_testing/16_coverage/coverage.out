@@ -1,0 +1,6 @@
+mode: set
+github.com/igoroutine-courses/open.testing/16_coverage/fizzbuzz.go:5.29,6.37 1 1
+github.com/igoroutine-courses/open.testing/16_coverage/fizzbuzz.go:7.27,8.20 1 1
+github.com/igoroutine-courses/open.testing/16_coverage/fizzbuzz.go:9.28,10.16 1 0
+github.com/igoroutine-courses/open.testing/16_coverage/fizzbuzz.go:11.28,12.16 1 0
+github.com/igoroutine-courses/open.testing/16_coverage/fizzbuzz.go:13.10,14.23 1 0
